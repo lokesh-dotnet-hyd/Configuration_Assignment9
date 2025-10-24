@@ -1,0 +1,6 @@
+@Configuration_Assignment9_HostAddress = http://localhost:5101
+
+GET {{Configuration_Assignment9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
